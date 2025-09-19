@@ -16,7 +16,35 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css"
     />
+    <style>
+      .category-alimentation {
+        --ion-color-primary: #4caf50;
+      }
+      .category-transport {
+        --ion-color-primary: #2196f3;
+      }
+      .category-loisirs {
+        --ion-color-primary: #ff9800;
+      }
+      .category-sante {
+        --ion-color-primary: #f44336;
+      }
+      .category-education {
+        --ion-color-primary: #9c27b0;
+      }
+      .category-autres {
+        --ion-color-primary: #607d8b;
+      }
+
+      .category-badge {
+        font-size: 0.75rem;
+        padding: 4px 8px;
+        border-radius: 12px;
+        margin-right: 10px;
+      }
+    </style>
   </head>
+
   <body>
     <ion-app>
       <ion-header
@@ -71,9 +99,14 @@
               </ion-card>
               <ion-list>
                 <ion-item>
+                  <ion-badge class="category-badge" color="medium"
+                    >💼 Aucune dépense</ion-badge
+                  >
+
                   <ion-label>Aucune dépense enregistrée</ion-label>
                 </ion-item>
               </ion-list>
+              <strong>Total des dépenses : <span>... $</span></strong>
             </ion-col>
           </ion-row>
         </ion-grid>
