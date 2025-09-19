@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css"
+    />
+  </head>
+  <body>
+    <ion-app>
+      <ion-header
+        ><ion-toolbar color="secondary">
+          <ion-title>Gestionnaire de dépenses</ion-title>
+        </ion-toolbar></ion-header
+      >
+      <ion-content>
+        <ion-grid>
+          <ion-row>
+            <ion-col size-md="6" offset-md="3">
+              <ion-card>
+                <ion-card-header>
+                  <ion-card-title>Nouvelle dépense</ion-card-title>
+                </ion-card-header>
+
+                <ion-card-content>
+                  <ion-input type="text" label="Intitulé"></ion-input>
+                  <ion-input type="number" label="montant"></ion-input>
+
+                  <ion-select label="Catégorie">
+                    <ion-select-option value="alimentation"
+                      >🍽️ Alimentation</ion-select-option
+                    >
+                    <ion-select-option value="transport"
+                      >🚗 Transport</ion-select-option
+                    >
+                    <ion-select-option value="loisirs"
+                      >🎮 Loisirs</ion-select-option
+                    >
+                    <ion-select-option value="santé"
+                      >⚕️ Santé</ion-select-option
+                    >
+                    <ion-select-option value="education"
+                      >📚 Éducation</ion-select-option
+                    >
+                    <ion-select-option value="autres"
+                      >📦 Autres</ion-select-option
+                    >
+                  </ion-select>
+                  <div class="ion-text-right ion-margin-top">
+                    <ion-button color="success" fill="outline"
+                      >Ajouter
+                      <ion-icon name="add-outline" slot="start"></ion-icon
+                    ></ion-button>
+                    <ion-button color="danger" fill="outline">
+                      <ion-icon name="add-outline" slot="end"></ion-icon
+                      >Réinitialiser</ion-button
+                    >
+                  </div>
+                </ion-card-content>
+              </ion-card>
+              <ion-list>
+                <ion-item>
+                  <ion-label>Aucune dépense enregistrée</ion-label>
+                </ion-item>
+              </ion-list>
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+      </ion-content>
+      <!-- <ion-footer>Footer</ion-footer> -->
+    </ion-app>
+  </body>
+</html>
