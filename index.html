@@ -62,10 +62,18 @@
                 </ion-card-header>
 
                 <ion-card-content>
-                  <ion-input type="text" label="Intitulé"></ion-input>
-                  <ion-input type="number" label="montant"></ion-input>
+                  <ion-input
+                    id="intitule"
+                    type="text"
+                    label="Intitulé"
+                  ></ion-input>
+                  <ion-input
+                    id="montant"
+                    type="number"
+                    label="montant"
+                  ></ion-input>
 
-                  <ion-select label="Catégorie">
+                  <ion-select id="categorie" label="Catégorie">
                     <ion-select-option value="alimentation"
                       >🍽️ Alimentation</ion-select-option
                     >
@@ -86,18 +94,18 @@
                     >
                   </ion-select>
                   <div class="ion-text-right ion-margin-top">
-                    <ion-button color="success" fill="outline"
+                    <ion-button id="btn-add" color="success" fill="outline"
                       >Ajouter
                       <ion-icon name="add-outline" slot="start"></ion-icon
                     ></ion-button>
-                    <ion-button color="danger" fill="outline">
+                    <ion-button id="btn-reset" color="danger" fill="outline">
                       <ion-icon name="add-outline" slot="end"></ion-icon
                       >Réinitialiser</ion-button
                     >
                   </div>
                 </ion-card-content>
               </ion-card>
-              <ion-list>
+              <ion-list id="liste-dep">
                 <ion-item>
                   <ion-badge class="category-badge" color="medium"
                     >💼 Aucune dépense</ion-badge
@@ -106,12 +114,15 @@
                   <ion-label>Aucune dépense enregistrée</ion-label>
                 </ion-item>
               </ion-list>
-              <strong>Total des dépenses : <span>... $</span></strong>
+              <strong
+                >Total des dépenses : <span id="total-dep">... $</span></strong
+              >
             </ion-col>
           </ion-row>
         </ion-grid>
       </ion-content>
       <!-- <ion-footer>Footer</ion-footer> -->
     </ion-app>
+    <script src="script.js"></script>
   </body>
 </html>
